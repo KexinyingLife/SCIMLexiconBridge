@@ -40,7 +40,7 @@ cd SCIMLexiconBridge
 直接运行项目脚本时，如果不带参数，会进入交互式菜单：
 
 ```bash
-./scim-lexicon-bridge.command
+./app.command
 ```
 
 菜单里可以直接完成：
@@ -86,9 +86,9 @@ python3 -m scim_lexicon_bridge.cli restore --backup "/path/to/backup-20260316-13
 也可以直接用项目自带的启动脚本：
 
 ```bash
-./scim-lexicon-bridge.command config --backup-dir "/path/to/backups"
-./scim-lexicon-bridge.command import --input-format scel /path/to/file.scel
-./scim-lexicon-bridge.command menu
+./app.command config --backup-dir "/path/to/backups"
+./app.command import --input-format scel /path/to/file.scel
+./app.command menu
 ```
 
 ## 支持的输入格式
