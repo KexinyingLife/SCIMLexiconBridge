@@ -7,8 +7,6 @@ __pycache__/
 build/
 dist/
 backups/
-imewlconverter/**/bin/
-imewlconverter/**/obj/
-imewlconverter/**/.git/
-imewlconverter/**/参考/
-imewlconverter/**/references/
+converter_engine/**/bin/
+converter_engine/**/obj/
+converter_engine/**/.git/

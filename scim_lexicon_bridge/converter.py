@@ -8,9 +8,9 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 IMEWLCONVERTER_DLL = (
     PROJECT_ROOT
-    / "imewlconverter/src/ImeWlConverterCmd/bin/Release/net10.0/ImeWlConverterCmd.dll"
+    / "converter_engine/src/ImeWlConverterCmd/bin/Release/net10.0/ImeWlConverterCmd.dll"
 )
-IMEWLCONVERTER_CSPROJ = PROJECT_ROOT / "imewlconverter/src/ImeWlConverterCmd/ImeWlConverterCmd.csproj"
+IMEWLCONVERTER_CSPROJ = PROJECT_ROOT / "converter_engine/src/ImeWlConverterCmd/ImeWlConverterCmd.csproj"
 DOTNET = "/opt/homebrew/bin/dotnet"
 
 

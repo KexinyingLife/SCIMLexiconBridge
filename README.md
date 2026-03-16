@@ -12,7 +12,7 @@
 
 - 支持设置默认备份目录
 - 支持导入多种第三方输入法词库
-- 通过 `imewlconverter` 统一转换外部词库格式
+- 内置并裁剪了 `imewlconverter` 转换内核
 - 自动把转换结果写入 SCIM 动态词库
 - 支持从备份恢复
 
@@ -26,7 +26,7 @@
 
 本项目使用 GPL-3.0-or-later。
 
-项目集成并调用了 GPL-3.0 的 `imewlconverter`。
+项目集成了经过裁剪的 `imewlconverter` 转换内核，因此整体以 GPL-3.0-or-later 发布。
 
 ## 使用说明
 
@@ -93,7 +93,7 @@ python3 -m scim_lexicon_bridge.cli restore --backup "/path/to/backup-20260316-13
 
 ## 支持的输入格式
 
-实际支持的格式以 `imewlconverter --list-formats` 为准，目前包括：
+实际支持的格式以内置转换内核输出为准，目前包括：
 
 - `bdict`
 - `bdpy`
@@ -124,5 +124,9 @@ python3 -m scim_lexicon_bridge.cli restore --backup "/path/to/backup-20260316-13
 ## 致谢
 
 - [studyzy/imewlconverter][1]
+
+## 第三方组件说明
+
+项目中的 `converter_engine/` 不是对上游仓库的完整复制，而是从 `imewlconverter` 中裁剪并重组出的最小转换内核，只保留了本项目实际需要的命令行入口、核心转换逻辑和资源文件。
 
 [1]:	https://github.com/studyzy/imewlconverter
