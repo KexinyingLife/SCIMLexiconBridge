@@ -1,0 +1,24 @@
+[project]
+name = "scim-lexicon-bridge"
+version = "0.1.0"
+description = "将第三方输入法词库转换并导入 macOS 自带简体拼音 SCIM 动态词库"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+authors = [
+  { name = "kexinying" }
+]
+dependencies = []
+
+[project.scripts]
+scim-lexicon-bridge = "scim_lexicon_bridge.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
