@@ -56,31 +56,31 @@ cd SCIMLexiconBridge
 先设置默认备份目录：
 
 ```bash
-PYTHONPATH=src python3 -m scim_lexicon_bridge.cli config --backup-dir "/path/to/backups"
+python3 -m scim_lexicon_bridge.cli config --backup-dir "/path/to/backups"
 ```
 
 导入词库：
 
 ```bash
-PYTHONPATH=src python3 -m scim_lexicon_bridge.cli import --input-format scel /path/to/file.scel
+python3 -m scim_lexicon_bridge.cli import --input-format scel /path/to/file.scel
 ```
 
 也可以一次导入多个文件：
 
 ```bash
-PYTHONPATH=src python3 -m scim_lexicon_bridge.cli import --input-format rime file1.dict.yaml file2.dict.yaml
+python3 -m scim_lexicon_bridge.cli import --input-format rime file1.dict.yaml file2.dict.yaml
 ```
 
 列出备份：
 
 ```bash
-PYTHONPATH=src python3 -m scim_lexicon_bridge.cli list-backups
+python3 -m scim_lexicon_bridge.cli list-backups
 ```
 
 恢复备份：
 
 ```bash
-PYTHONPATH=src python3 -m scim_lexicon_bridge.cli restore --backup "/path/to/backup-20260316-130000"
+python3 -m scim_lexicon_bridge.cli restore --backup "/path/to/backup-20260316-130000"
 ```
 
 也可以直接用项目自带的启动脚本：
