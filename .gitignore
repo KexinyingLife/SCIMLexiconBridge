@@ -10,3 +10,5 @@ backups/
 third_party/**/bin/
 third_party/**/obj/
 third_party/**/.git/
+third_party/**/参考/
+third_party/**/references/
